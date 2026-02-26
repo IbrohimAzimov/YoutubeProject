@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+input {
+    width: 600px;
+    height: 45px;
+    border-radius: 25px;
+    text-indent: 20px;
+    border: 1px solid grey;
+    background: #ffffff1f;
+    box-shadow: 5px 5px 5px #888585;
+    outline: none;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+#searchBtn {
+    width: 60px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #dbd3d369;
+    border-radius: 0 20px 20px 0;
+    border: 1px solid rgb(160, 156, 156); 
+    position: relative;
+    right: 60px;
+    top: 10px;  
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+.video-card:focus{
+    transform: scale(3);
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 200px;
+  margin-top: 50px;
+}
+
+.video-info {
+  padding: 10px;
+}
+
+.video-info h3 {
+  font-size: 16px;
+  margin: 0;
+}
+
+
+
+
+
+.container {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+
+.btn-togg {
+    border-radius: 20px;
+    padding: 10px;
+    outline: none;
+    border: none;
+    margin-top: 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.btn {
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn1 {
+    border: none;
+    padding: 10px;
+    border: 1px solid #fff;
+    background: #000;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+
+}
+
+.ytext {
+    font-weight: 800;
+    margin-top: 25px;
+    font-size: 25px;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
